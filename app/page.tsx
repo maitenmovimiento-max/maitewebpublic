@@ -90,7 +90,7 @@ export default async function HomePage() {
               </article>
               <article className="service-card service-card--ebook">
                 <span className="service-card__number">03</span>
-                <p className="service-card__tag">Ebook digital · estimulación para bebés</p>
+                <p className="service-card__tag">Ebook digital · primer año del bebé</p>
                 <div className="service-card__cover">
                   <Image
                     src="/images/ebook-estimular-y-conectar.webp"
@@ -100,15 +100,15 @@ export default async function HomePage() {
                     sizes="(max-width: 640px) 46vw, 190px"
                   />
                 </div>
-                <h3>Ebook de estimulación para bebés</h3>
-                <p>Una guía digital con propuestas simples para acompañar los momentos de juego y exploración de tu bebé.</p>
+                <h3>Estimular y conectar</h3>
+                <p>Una guía amable para acompañar el primer año de tu bebé: ideas simples por etapa, conexión cotidiana y seguridad para leer sin agobio.</p>
                 <p className="service-card__price">$6.000 CLP <span>· ≈ US$6</span></p>
                 <ul>
-                  <li><Check size={17} /> Ebook digital de estimulación para bebés</li>
-                  <li><Check size={17} /> Ideas para acompañar el juego y la exploración</li>
-                  <li><Check size={17} /> Un recurso práctico para consultar a tu ritmo</li>
+                  <li><Check size={17} /> Guía mes a mes, desde el nacimiento hasta los 12 meses</li>
+                  <li><Check size={17} /> Actividades de juego, tummy time y señales para pausar</li>
+                  <li><Check size={17} /> 3 bonus: registro de momentos, 50 rimas y plan de 10 minutos</li>
                 </ul>
-                <a className="button service-card__button" href="https://wa.me/56987572067?text=Hola%20Maite%2C%20quiero%20comprar%20el%20ebook%20de%20estimulaci%C3%B3n%20para%20beb%C3%A9s." target="_blank" rel="noreferrer">Quiero comprar el ebook <MessageCircle size={17} /></a>
+                <a className="button service-card__button" href="https://wa.me/56987572067?text=Hola%20Maite%2C%20quiero%20comprar%20el%20ebook%20Estimular%20y%20conectar." target="_blank" rel="noreferrer">Quiero comprar el ebook <MessageCircle size={17} /></a>
               </article>
             </div>
           </div>
