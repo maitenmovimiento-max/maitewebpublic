@@ -88,9 +88,18 @@ export default async function HomePage() {
                 </ul>
                 <a className="text-link" href="https://curso.maitenmovimiento.cl" target="_blank" rel="noreferrer">Ver el curso <ArrowRight size={17} /></a>
               </article>
-              <article className="service-card">
+              <article className="service-card service-card--ebook">
                 <span className="service-card__number">03</span>
                 <p className="service-card__tag">Ebook digital · estimulación para bebés</p>
+                <div className="service-card__cover">
+                  <Image
+                    src="/images/ebook-estimular-y-conectar.webp"
+                    alt="Portada del ebook Estimular y conectar: un bebé juega boca abajo sobre una mantita lavanda mientras su mamá le acerca un sonajero"
+                    width={720}
+                    height={1018}
+                    sizes="(max-width: 640px) 46vw, 190px"
+                  />
+                </div>
                 <h3>Ebook de estimulación para bebés</h3>
                 <p>Una guía digital con propuestas simples para acompañar los momentos de juego y exploración de tu bebé.</p>
                 <p className="service-card__price">$6.000 CLP <span>· ≈ US$6</span></p>

@@ -119,6 +119,12 @@ em { color: var(--purple); font-weight: 500; }
 .service-card li { display: flex; gap: .65rem; align-items: center; font-size: .9rem; }
 .service-card li svg { color: var(--sage); }
 .service-card > .text-link, .service-card > .service-card__button { align-self: flex-start; margin-top: auto; }
+.service-card--ebook .service-card__tag { margin-bottom: 1.9rem; }
+.service-card__cover { position: relative; width: min(48%, 190px); margin: 0 0 2.2rem .5rem; transform: rotate(-3deg); transition: transform .45s cubic-bezier(.16, 1, .3, 1); }
+.service-card__cover::before { content: ""; position: absolute; inset: 7% -9% -5% 12%; border-radius: 8px; background: var(--lavender-strong); transform: rotate(7deg); }
+.service-card__cover img { position: relative; display: block; width: 100%; height: auto; border-radius: 3px 9px 9px 3px; box-shadow: 0 22px 40px -20px rgba(53, 20, 67, .6), 0 3px 8px rgba(53, 20, 67, .16); }
+.service-card--ebook:hover .service-card__cover { transform: rotate(-1deg) translateY(-6px); }
+@media (prefers-reduced-motion: reduce) { .service-card__cover { transition: none; } }
 
 .guides-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
 .guide-card { overflow: hidden; border: 1px solid rgba(53,20,67,.08); border-radius: var(--radius); background: white; transition: transform .3s ease, box-shadow .3s ease; }
