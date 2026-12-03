@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, MessageCircle, Sparkles } from "lucide-react";
+import { ArrowRight, Check, MessageCircle } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { HomeHero } from "@/components/home-hero";
 import { SiteFooter } from "@/components/site-footer";
@@ -106,7 +106,7 @@ export default async function HomePage() {
             {featuredGuides.length ? (
               <div className="guides-grid">{featuredGuides.map((guide, index) => <GuideCard key={guide.id} guide={guide} priority={index === 0} />)}</div>
             ) : (
-              <div className="empty-state"><Sparkles /><h3>Las primeras guías están en preparación</h3><p>Muy pronto encontrarás aquí recursos prácticos para cada etapa.</p></div>
+              <div className="empty-state"><h3>Las primeras guías están en preparación</h3><p>Muy pronto encontrarás aquí recursos prácticos para cada etapa.</p></div>
             )}
           </div>
         </section>
