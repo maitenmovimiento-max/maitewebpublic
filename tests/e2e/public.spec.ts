@@ -8,12 +8,13 @@ test("la portada presenta la propuesta y las guías", async ({ page }) => {
   await expect(page.getByRole("heading", { name: /información que te ayuda/i })).toBeVisible();
 });
 
-test("el catálogo abre una guía dinámica", async ({ page }) => {
+test("el catálogo carga y no expone guías en borrador", async ({ page }) => {
   await page.goto("/guias");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Guías");
-  await page.getByRole("link", { name: /leer movimiento seguro/i }).first().click();
-  await expect(page).toHaveURL(/\/guias\/movimiento-seguro-primer-trimestre/);
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Movimiento seguro");
+  await expect(page.getByRole("link", { name: /leer movimiento seguro/i })).toHaveCount(0);
+
+  const draft = await page.goto("/guias/movimiento-seguro-primer-trimestre");
+  expect(draft?.status()).toBe(404);
 });
 
 test("las páginas públicas no tienen violaciones críticas de accesibilidad", async ({ page }) => {
