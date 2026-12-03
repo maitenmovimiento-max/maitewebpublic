@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, Heart, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Check, MessageCircle } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
+import { HomeHero } from "@/components/home-hero";
 import { SiteFooter } from "@/components/site-footer";
 import { GuideCard } from "@/components/guide-card";
 import { ContactForm } from "@/components/contact-form";
@@ -20,34 +21,7 @@ export default async function HomePage() {
     <>
       <SiteHeader />
       <main>
-        <section className="hero" id="inicio">
-          <div className="hero__wash" aria-hidden="true" />
-          <div className="shell hero__grid">
-            <div className="hero__copy">
-              <p className="eyebrow">Movimiento prenatal &amp; postparto</p>
-              <h1>Tu cuerpo cambia.<br /><em>Tu fuerza también.</em></h1>
-              <p className="hero__lead">Acompañamiento profesional y humano para que vuelvas a confiar en tu cuerpo, te muevas con seguridad y vivas cada etapa con más calma.</p>
-              <div className="button-row">
-                <Link className="button" href="#contacto">Agenda una evaluación <ArrowRight size={18} /></Link>
-                <Link className="button button--ghost" href="/guias">Explorar guías</Link>
-              </div>
-              <div className="trust-row" aria-label="Características del servicio">
-                <span><ShieldCheck size={18} /> Movimiento adaptado</span>
-                <span><Heart size={18} /> Acompañamiento cercano</span>
-              </div>
-            </div>
-            <div className="hero__visual">
-              <div className="hero__image">
-                <Image src="/images/maite-embarazo-perfil.jpeg" alt="Maite embarazada junto a una pesa kettlebell" fill priority sizes="(max-width: 800px) 92vw, 44vw" />
-              </div>
-              <div className="hero__note">
-                <Sparkles size={20} />
-                <p><strong>Tu proceso es único</strong><span>El plan también debería serlo.</span></p>
-              </div>
-              <span className="hero__seal" aria-hidden="true">MOVER · RESPIRAR · CONFIAR ·</span>
-            </div>
-          </div>
-        </section>
+        <HomeHero />
 
         <section className="trust-band" aria-label="Modalidades">
           <div className="shell trust-band__grid">
@@ -132,7 +106,7 @@ export default async function HomePage() {
             {featuredGuides.length ? (
               <div className="guides-grid">{featuredGuides.map((guide, index) => <GuideCard key={guide.id} guide={guide} priority={index === 0} />)}</div>
             ) : (
-              <div className="empty-state"><Sparkles /><h3>Las primeras guías están en preparación</h3><p>Muy pronto encontrarás aquí recursos prácticos para cada etapa.</p></div>
+              <div className="empty-state"><h3>Las primeras guías están en preparación</h3><p>Muy pronto encontrarás aquí recursos prácticos para cada etapa.</p></div>
             )}
           </div>
         </section>
