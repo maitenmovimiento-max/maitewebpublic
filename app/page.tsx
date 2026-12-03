@@ -6,12 +6,15 @@ import { SiteFooter } from "@/components/site-footer";
 import { GuideCard } from "@/components/guide-card";
 import { ContactForm } from "@/components/contact-form";
 import { Faq } from "@/components/faq";
+import { EbookOffer } from "@/components/ebook-offer";
 import { listFeaturedGuides } from "@/lib/guides";
+import { EBOOK_PRICE_OFFER, EBOOK_PRICE_REGULAR, formatClp, getEbookSavings } from "@/lib/ebook-offer";
 
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const featuredGuides = await listFeaturedGuides();
+  const ebookSavings = getEbookSavings();
 
   return (
     <>
@@ -102,17 +105,23 @@ export default async function HomePage() {
                 </div>
                 <h3>Estimular y conectar</h3>
                 <p>Una guía amable para acompañar el primer año de tu bebé: ideas simples por etapa, conexión cotidiana y seguridad para leer sin agobio.</p>
-                <p className="service-card__price">$6.000 CLP <span>· ≈ US$6</span></p>
+                <div className="service-card__price-block">
+                  <s><span className="sr-only">Precio normal: </span>{formatClp(EBOOK_PRICE_REGULAR)}</s>
+                  <p className="service-card__price"><span className="sr-only">Precio con descuento: </span>{formatClp(EBOOK_PRICE_OFFER)} <span>CLP</span></p>
+                  <span className="service-card__discount">-{ebookSavings.percent}%</span>
+                </div>
                 <ul>
                   <li><Check size={17} /> Guía mes a mes, desde el nacimiento hasta los 12 meses</li>
                   <li><Check size={17} /> Actividades de juego, tummy time y señales para pausar</li>
-                  <li><Check size={17} /> 3 bonus: registro de momentos, 50 rimas y plan de 10 minutos</li>
+                  <li><Check size={17} /> 3 bonus de regalo: registro de momentos, 50 rimas y plan de 10 minutos</li>
                 </ul>
-                <a className="button service-card__button" href="https://wa.me/56987572067?text=Hola%20Maite%2C%20quiero%20comprar%20el%20ebook%20Estimular%20y%20conectar." target="_blank" rel="noreferrer">Quiero comprar el ebook <MessageCircle size={17} /></a>
+                <Link className="button service-card__button" href="#ebook">Ver ebook + 3 bonus <ArrowRight size={17} /></Link>
               </article>
             </div>
           </div>
         </section>
+
+        <EbookOffer />
 
         <section className="section section--lavender" id="guias">
           <div className="shell">
