@@ -97,16 +97,16 @@ export default async function HomePage() {
 
         <EbookOffer />
 
-        <section className="section section--lavender" id="guias">
+        <section className="section section--lavender blog-home" id="blog">
           <div className="shell">
             <div className="section-heading section-heading--split">
-              <div><p className="eyebrow">Biblioteca Maiten</p><h2>Información que te ayuda<br />a moverte con <em>confianza.</em></h2></div>
-              <div><p>Guías claras, revisables y pensadas para acompañarte desde el teléfono, sin descargar archivos pesados.</p><Link className="text-link" href="/guias">Ver todas las guías <ArrowRight size={17} /></Link></div>
+              <div><p className="eyebrow">Blog MaitenMovimiento</p><h2>Una pregunta puede abrir<br /><em>un camino nuevo.</em></h2></div>
+              <div><p>Lecturas claras sobre embarazo, postparto y maternidad, para encontrar una idea útil en la etapa que estás viviendo.</p><Link className="text-link" href="/blog">Ver todos los artículos <ArrowRight size={17} /></Link></div>
             </div>
             {featuredGuides.length ? (
               <div className="guides-grid">{featuredGuides.map((guide, index) => <GuideCard key={guide.id} guide={guide} priority={index === 0} />)}</div>
             ) : (
-              <div className="empty-state"><h3>Las primeras guías están en preparación</h3><p>Muy pronto encontrarás aquí recursos prácticos para cada etapa.</p></div>
+              <div className="empty-state"><h3>Los artículos están en preparación</h3><p>Muy pronto encontrarás aquí recursos prácticos para cada etapa.</p></div>
             )}
           </div>
         </section>

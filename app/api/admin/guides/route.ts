@@ -20,11 +20,11 @@ export async function POST(request: Request) {
   if (!parsed.success) return NextResponse.json({ error: parsed.error.issues[0]?.message || "Datos inválidos." }, { status: 400 });
   try {
     const guide = await createGuide(parsed.data);
-    revalidatePath("/"); revalidatePath("/guias"); revalidatePath(`/guias/${guide.slug}`);
+    revalidatePath("/"); revalidatePath("/blog"); revalidatePath(`/blog/${guide.slug}`);
     return NextResponse.json(guide, { status: 201 });
   } catch (error) {
     console.error("Create guide failed", error);
-    if (isUniqueViolation(error)) return NextResponse.json({ error: "Ya existe una guía con ese enlace." }, { status: 409 });
-    return NextResponse.json({ error: "No se pudo crear la guía en este momento." }, { status: 503 });
+    if (isUniqueViolation(error)) return NextResponse.json({ error: "Ya existe un artículo con ese enlace." }, { status: 409 });
+    return NextResponse.json({ error: "No se pudo crear el artículo en este momento." }, { status: 503 });
   }
 }

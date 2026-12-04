@@ -2,6 +2,8 @@
 
 Sitio web de Maite en Movimiento, construido con Next.js 16, React 19, TypeScript, Neon Postgres y Drizzle ORM. Incluye una biblioteca pública de guías Markdown, renderizado seguro, SEO dinámico y un panel privado de edición.
 
+La biblioteca se presenta como blog en `/blog`; los enlaces anteriores de `/guias` redirigen a la URL correspondiente. El inicio muestra artículos publicados aunque ninguno esté marcado como destacado. El criterio para nuevos borradores está en [docs/blog-editorial.md](docs/blog-editorial.md).
+
 ## Desarrollo local
 
 1. Instala Node.js 22 y pnpm 11.

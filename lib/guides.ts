@@ -18,7 +18,13 @@ export async function listPublishedGuides(): Promise<Guide[]> {
 
 export async function listFeaturedGuides(limit = 3): Promise<Guide[]> {
   const items = await listPublishedGuides();
-  return items.filter((guide) => guide.featured).slice(0, limit);
+  return selectHomepageGuides(items, limit);
+}
+
+export function selectHomepageGuides(items: Guide[], limit = 3): Guide[] {
+  const featured = items.filter((guide) => guide.featured);
+  const remaining = items.filter((guide) => !guide.featured);
+  return [...featured, ...remaining].slice(0, limit);
 }
 
 export async function getPublishedGuide(slug: string): Promise<Guide | null> {
