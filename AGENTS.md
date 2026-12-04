@@ -7,3 +7,10 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Publicación del sitio principal
+
+- Este repositorio es la fuente de `maitenmovimiento.cl` y pertenece a `maitenmovimiento-max` en GitHub.
+- El dominio público se sirve desde el proyecto existente de Netlify, que construye la rama de producción configurada allí.
+- Trabaja mediante cambios en este repositorio y su flujo de GitHub. No hagas despliegues en Vercel para este sitio.
+- Verifica el despliegue de Netlify y `maitenmovimiento.cl` antes de afirmar que una versión está publicada.
