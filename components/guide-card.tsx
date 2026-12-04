@@ -9,7 +9,7 @@ export function GuideCard({ guide, priority = false }: { guide: Guide; priority?
 
   return (
     <article className="guide-card">
-      <Link className="guide-card__media" href={`/guias/${guide.slug}`} aria-label={`Leer ${guide.title}`}>
+      <Link className="guide-card__media" href={`/blog/${guide.slug}`} aria-label={`Leer ${guide.title}`}>
         {cover.coverImageUrl ? (
           <GuideCover src={cover.coverImageUrl} alt={cover.coverImageAlt || ""} priority={priority} />
         ) : (
@@ -19,9 +19,9 @@ export function GuideCard({ guide, priority = false }: { guide: Guide; priority?
       </Link>
       <div className="guide-card__body">
         <div className="guide-card__meta"><Clock3 size={15} /> {guide.readTime} min de lectura</div>
-        <h3><Link href={`/guias/${guide.slug}`}>{guide.title}</Link></h3>
+        <h3><Link href={`/blog/${guide.slug}`}>{guide.title}</Link></h3>
         <p>{guide.excerpt}</p>
-        <Link className="text-link" href={`/guias/${guide.slug}`}>Leer guía <ArrowUpRight size={17} /></Link>
+        <Link className="text-link" href={`/blog/${guide.slug}`}>Leer artículo <ArrowUpRight size={17} /></Link>
       </div>
     </article>
   );

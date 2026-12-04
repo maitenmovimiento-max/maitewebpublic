@@ -29,7 +29,7 @@ export function LoginForm({ configured }: { configured: boolean }) {
         <span className="admin-login__icon"><LockKeyhole /></span>
         <p className="eyebrow">Biblioteca editorial</p>
         <h1>Panel Maiten</h1>
-        <p>Administra tus guías y el contenido que compartes con tu comunidad.</p>
+        <p>Administra los artículos y el contenido que compartes con tu comunidad.</p>
         {!configured ? (
           <div className="admin-alert admin-alert--warning" role="alert">Falta configurar el acceso seguro del panel en Netlify. Revisa la guía de instalación.</div>
         ) : (

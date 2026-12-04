@@ -21,12 +21,12 @@ export async function PUT(request: Request, { params }: Context) {
   if (!idSchema.safeParse(id).success) return NextResponse.json({ error: "Identificador inválido." }, { status: 400 });
   try {
     const guide = await updateGuide(id, parsed.data);
-    if (!guide) return NextResponse.json({ error: "Guía no encontrada." }, { status: 404 });
-    revalidatePath("/"); revalidatePath("/guias"); revalidatePath(`/guias/${guide.slug}`);
+    if (!guide) return NextResponse.json({ error: "Artículo no encontrado." }, { status: 404 });
+    revalidatePath("/"); revalidatePath("/blog"); revalidatePath(`/blog/${guide.slug}`);
     return NextResponse.json(guide);
   } catch (error) {
     console.error("Update guide failed", error);
-    if (isUniqueViolation(error)) return NextResponse.json({ error: "Ya existe una guía con ese enlace." }, { status: 409 });
+    if (isUniqueViolation(error)) return NextResponse.json({ error: "Ya existe un artículo con ese enlace." }, { status: 409 });
     return NextResponse.json({ error: "No se pudo actualizar en este momento." }, { status: 503 });
   }
 }
@@ -39,8 +39,8 @@ export async function DELETE(request: Request, { params }: Context) {
   if (!idSchema.safeParse(id).success) return NextResponse.json({ error: "Identificador inválido." }, { status: 400 });
   try {
     const archived = await archiveGuide(id);
-    if (!archived) return NextResponse.json({ error: "Guía no encontrada." }, { status: 404 });
-    revalidatePath("/"); revalidatePath("/guias");
+    if (!archived) return NextResponse.json({ error: "Artículo no encontrado." }, { status: 404 });
+    revalidatePath("/"); revalidatePath("/blog");
     return NextResponse.json({ ok: true, archived: true });
   } catch (error) {
     console.error("Archive guide failed", error);

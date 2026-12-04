@@ -14,3 +14,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - El dominio público se sirve desde el proyecto existente de Netlify, que construye la rama de producción configurada allí.
 - Trabaja mediante cambios en este repositorio y su flujo de GitHub. No hagas despliegues en Vercel para este sitio.
 - Verifica el despliegue de Netlify y `maitenmovimiento.cl` antes de afirmar que una versión está publicada.
+- Usa `maitemovimiento@gmail.com` como cuenta de trabajo para GitHub, Netlify, dominio y cualquier otro servicio de este proyecto. Comprueba la cuenta activa antes de gestionar accesos, conexiones o publicaciones.

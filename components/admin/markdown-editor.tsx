@@ -44,7 +44,7 @@ export function MarkdownEditor({ value, onChange }: { value: string; onChange: (
         className="markdown-editor__input"
         value={value}
         onChange={(event) => { setFileName(""); onChange(event.target.value); }}
-        aria-label="Contenido Markdown de la guía"
+        aria-label="Contenido Markdown del artículo"
         spellCheck
       />
       {error && <p className="admin-alert" role="alert">{error}</p>}

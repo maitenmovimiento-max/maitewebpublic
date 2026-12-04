@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { markdownToSafeHtml } from "@/lib/markdown";
+import { markdownToBlogHtml, markdownToSafeHtml } from "@/lib/markdown";
 
 describe("Markdown de guías", () => {
   it("convierte estructura Markdown a HTML seguro", () => {
@@ -28,5 +28,21 @@ describe("Markdown de guías", () => {
     const html = markdownToSafeHtml("Una guía breve y directa.");
 
     expect(html).toContain('class="guide-section guide-section--single"');
+  });
+
+  it("crea un índice con anclas únicas sin permitir HTML peligroso", () => {
+    const article = markdownToBlogHtml("## Movimiento & descanso\n\nTexto.\n\n## Movimiento & descanso\n\n<script>alert(1)</script>");
+    expect(article.headings).toEqual([
+      { id: "movimiento-descanso", title: "Movimiento & descanso" },
+      { id: "movimiento-descanso-2", title: "Movimiento & descanso" },
+    ]);
+    expect(article.html).toContain('id="movimiento-descanso-2"');
+    expect(article.html).not.toContain("<script");
+  });
+
+  it("mantiene un único título principal en la página del artículo", () => {
+    const article = markdownToBlogHtml("# Un título repetido\n\n## Contexto\n\nTexto.");
+    expect(article.html).not.toContain("<h1>");
+    expect(article.headings[0].title).toBe("Un título repetido");
   });
 });

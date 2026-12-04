@@ -27,7 +27,7 @@ export function SiteFooter({
         <div>
           <p className="footer-title">Explora</p>
           <Link href="/#servicios">Servicios</Link>
-          <Link href="/guias">Biblioteca de guías</Link>
+          <Link href="/blog">Blog</Link>
           <Link href="/#sobre-maite">Sobre Maite</Link>
         </div>
         <div>

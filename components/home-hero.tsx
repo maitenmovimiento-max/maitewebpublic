@@ -23,7 +23,7 @@ export function HomeHero() {
           <p className="hero__lead">Entrenamiento prenatal y postparto adaptado a tu etapa, con seguimiento cercano para moverte con seguridad desde casa.</p>
           <div className="button-row">
             <Link className="button" href="#contacto">Agenda una evaluación <ArrowRight size={18} /></Link>
-            <Link className="button button--ghost" href="/guias">Explorar guías</Link>
+            <Link className="button button--ghost" href="/blog">Explorar el blog</Link>
           </div>
         </div>
       </motion.div>
