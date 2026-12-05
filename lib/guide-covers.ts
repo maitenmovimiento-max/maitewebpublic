@@ -4,44 +4,44 @@ type GuideCover = Pick<Guide, "coverImageUrl" | "coverImageAlt">;
 
 const publishedGuideCovers: Record<string, GuideCover> = {
   "cuidar-tu-alimentacion-en-el-posparto": {
-    coverImageUrl: "/images/guias/alimentacion-postparto.png",
-    coverImageAlt: "Ilustración editorial de alimentos, agua y objetos de autocuidado para el postparto",
+    coverImageUrl: "/images/guias/foto-alimentacion-posparto.webp",
+    coverImageAlt: "Madre en el posparto prepara una comida y agua mientras su bebé descansa cerca",
   },
   "volver-a-conectarte-contigo-en-la-maternidad": {
-    coverImageUrl: "/images/guias/conexion-maternidad.png",
-    coverImageAlt: "Ilustración editorial de un rincón tranquilo con una libreta, una taza y una manta",
+    coverImageUrl: "/images/guias/foto-conexion-maternidad.webp",
+    coverImageAlt: "Madre toma un momento de calma junto a una ventana con su libreta mientras el bebé duerme",
   },
   "adaptar-el-entrenamiento-segun-tu-energia": {
-    coverImageUrl: "/images/guias/energia-entrenamiento.png",
-    coverImageAlt: "Ilustración editorial de objetos de movimiento y piedras que representan niveles de energía",
+    coverImageUrl: "/images/guias/foto-energia-entrenamiento.webp",
+    coverImageAlt: "Mujer embarazada hace una pausa para beber agua durante una sesión de movimiento en casa",
   },
   "entrenamiento-mes-a-mes": {
-    coverImageUrl: "/images/guias/entrenamiento-mes-a-mes.png",
-    coverImageAlt: "Ilustración editorial de una planificación circular y una planta en crecimiento",
+    coverImageUrl: "/images/guias/foto-entrenamiento-mes-a-mes.webp",
+    coverImageAlt: "Mujer embarazada realiza un movimiento suave junto a un calendario de entrenamiento",
   },
   "movilidad-suave-al-final-del-dia": {
-    coverImageUrl: "/images/guias/movilidad-final-del-dia.png",
-    coverImageAlt: "Ilustración editorial de una colchoneta, cojín y luz de atardecer para movilidad suave",
+    coverImageUrl: "/images/guias/foto-movilidad-final-del-dia.webp",
+    coverImageAlt: "Mujer embarazada se mueve suavemente en casa con luz de atardecer",
   },
   "empezar-a-moverte-a-los-7-meses-de-embarazo": {
-    coverImageUrl: "/images/guias/moverse-7-meses.png",
-    coverImageAlt: "Ilustración editorial de zapatos, agua y un camino de pasos suaves durante el embarazo",
+    coverImageUrl: "/images/guias/foto-moverse-7-meses.webp",
+    coverImageAlt: "Mujer en el tercer trimestre camina a ritmo tranquilo por un sendero arbolado",
   },
   "hasta-cuanto-peso-puedo-levantar-durante-el-embarazo": {
-    coverImageUrl: "/images/guias/carga-embarazo.png",
-    coverImageAlt: "Ilustración editorial de una pesa y bloques de apoyo que sugieren fuerza gradual",
+    coverImageUrl: "/images/guias/foto-carga-embarazo.webp",
+    coverImageAlt: "Mujer embarazada evalúa una bolsa de compras antes de levantarla",
   },
   "mover-el-cuerpo-en-el-embarazo-una-forma-realista-de-empezar": {
-    coverImageUrl: "/images/guias/empezar-moverse-embarazo.png",
-    coverImageAlt: "Ilustración editorial de una colchoneta, banda elástica y primeros pasos de movimiento",
+    coverImageUrl: "/images/guias/foto-empezar-moverse-embarazo.webp",
+    coverImageAlt: "Mujer embarazada prepara sus zapatillas y una colchoneta para comenzar a moverse",
   },
   "adaptar-ejercicio-embarazo": {
-    coverImageUrl: "/images/guias/adaptar-ejercicio-embarazo.png",
-    coverImageAlt: "Ilustración editorial de implementos de ejercicio adaptables y formas modulares",
+    coverImageUrl: "/images/guias/foto-adaptar-ejercicio-embarazo.webp",
+    coverImageAlt: "Mujer embarazada conversa con una entrenadora sobre una adaptación de ejercicio",
   },
   "entrenar-con-peso-en-el-embarazo": {
-    coverImageUrl: "/images/guias/fuerza-embarazo.png",
-    coverImageAlt: "Ilustración editorial de una pesa, una colchoneta y una libreta para entrenar con criterio",
+    coverImageUrl: "/images/guias/foto-fuerza-embarazo.webp",
+    coverImageAlt: "Mujer embarazada practica fuerza con mancuernas ligeras bajo supervisión",
   },
 };
 
