@@ -96,9 +96,10 @@ export default async function BlogArticlePage({ params }: Props) {
                     {updatedDate !== publishedDate && <span>Actualizado: {updatedDate}</span>}
                   </div>
                 </div>
-                <div className="article-cover blog-article__cover">
+                <figure className="article-cover blog-article__cover">
                   {cover.coverImageUrl ? <GuideCover src={cover.coverImageUrl} alt={cover.coverImageAlt || ""} priority /> : <span className="article-cover__letter" aria-hidden="true">M</span>}
-                </div>
+                  {cover.coverImageUrl && <figcaption>Imagen ilustrativa</figcaption>}
+                </figure>
               </div>
             </div>
           </header>
@@ -109,6 +110,7 @@ export default async function BlogArticlePage({ params }: Props) {
               {headings.length > 1 && <nav aria-label="En este artículo"><strong>En este artículo</strong>{headings.map((heading) => <a href={`#${heading.id}`} key={heading.id}>{heading.title}</a>)}</nav>}
             </aside>
             <div>
+              {headings.length > 1 && <details className="blog-article__mobile-toc"><summary>En este artículo</summary><nav aria-label="Secciones del artículo">{headings.map((heading) => <a href={`#${heading.id}`} key={heading.id}>{heading.title}</a>)}</nav></details>}
               <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
               <p className="medical-note"><strong>Nota de cuidado:</strong> este contenido es educativo y no reemplaza la evaluación ni las indicaciones de tu profesional de salud.</p>
               <div className="blog-article__cta">
