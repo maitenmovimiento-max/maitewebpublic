@@ -1,7 +1,7 @@
 const WHATSAPP_NUMBER = "56987572067";
 
 export const EBOOK_PRICE_REGULAR = 25_000;
-export const EBOOK_PRICE_OFFER = 19_990;
+export const EBOOK_PRICE_OFFER = 14_690;
 
 export function formatClp(amount: number): string {
   return `$${new Intl.NumberFormat("es-CL").format(amount)}`;

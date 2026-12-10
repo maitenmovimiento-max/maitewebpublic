@@ -4,11 +4,11 @@ import { EBOOK_BONUSES, EBOOK_TOTAL_PAGES, formatClp, getEbookSavings, getEbookW
 describe("oferta del ebook", () => {
   it("formatea pesos chilenos con punto de miles", () => {
     expect(formatClp(25000)).toBe("$25.000");
-    expect(formatClp(19990)).toBe("$19.990");
+    expect(formatClp(14690)).toBe("$14.690");
   });
 
   it("calcula el ahorro entre el precio normal y el de oferta", () => {
-    expect(getEbookSavings(25000, 19990)).toEqual({ amount: 5010, percent: 20 });
+    expect(getEbookSavings()).toEqual({ amount: 10310, percent: 41 });
   });
 
   it("no informa ahorro negativo si la oferta supera el precio normal", () => {
@@ -16,9 +16,9 @@ describe("oferta del ebook", () => {
   });
 
   it("arma el enlace de WhatsApp con el precio de oferta", () => {
-    const url = new URL(getEbookWhatsappUrl(19990));
+    const url = new URL(getEbookWhatsappUrl());
     expect(url.hostname).toBe("wa.me");
-    expect(url.searchParams.get("text")).toContain("+ 3 bonus a $19.990");
+    expect(url.searchParams.get("text")).toContain("+ 3 bonus a $14.690");
   });
 
   it("incluye los 3 bonus y suma las páginas de los 4 PDF", () => {
